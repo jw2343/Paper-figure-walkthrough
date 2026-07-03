@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文图解梳理"
+  short_description: "按图逐步拆解论文分析逻辑结果解读机制主线和阅读重点"
+  default_prompt: "Use $paper-figure-walkthrough to按图解式风格梳理这篇论文，帮助我阅读理解。"
